@@ -1,0 +1,43 @@
+{
+  "name": "makephotos",
+  "version": "1.0.0",
+  "description": "Official SDK for MakePhotos AI — generate studio-quality photos with AI",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "pnpm build"
+  },
+  "homepage": "https://makephotos.ai",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/makephotos-ai/sdk"
+  },
+  "keywords": [
+    "makephotos",
+    "ai",
+    "photos",
+    "image-generation",
+    "sdk",
+    "ai-agent",
+    "product-photography"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "tsup": "^8",
+    "typescript": "^5"
+  }
+}
